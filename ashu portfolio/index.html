@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ashirwad Jha — AI/ML Engineer &amp; Creative Technologist</title>
+<meta name="description" content="Ashirwad Jha — Aspiring AI/ML Engineer, Python Developer, Generative AI builder and 3D interior visualizer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body data-page="home">
+
+<div class="cursor-dot"></div>
+<div class="cursor-ring"></div>
+<div id="transition-overlay"></div>
+
+<div id="preloader">
+  <div class="pre-word">Initializing Portfolio</div>
+  <div class="pre-count">00</div>
+  <div class="pre-bar"><span></span></div>
+</div>
+
+<canvas id="bg-canvas"></canvas>
+<div class="grain"></div>
+<div class="vignette"></div>
+
+<header class="nav">
+  <div class="nav-brand"><span class="dot"></span>ASHIRWAD&nbsp;JHA</div>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+  <nav class="nav-links" id="navLinks">
+    <a href="index.html" data-page="home" data-internal>Home</a>
+    <a href="about.html" data-page="about" data-internal>About</a>
+    <a href="projects.html" data-page="projects" data-internal>Projects</a>
+    <a href="skills.html" data-page="skills" data-internal>Skills</a>
+    <a href="contact.html" data-page="contact" data-internal>Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="eyebrow">Aspiring AI/ML Engineer · New Delhi, India</div>
+    <h1 class="hero-headline">
+      <span class="line"><span>Building intelligent</span></span>
+      <span class="line"><span>systems with a <em class="accent">designer's</em></span></span>
+      <span class="line"><span>eye for form.</span></span>
+    </h1>
+    <p class="hero-sub reveal">Ashirwad Jha — Python developer and generative AI builder crafting voice assistants, AI agents and 3D interior visualizations that feel considered, not average.</p>
+    <div class="hero-meta reveal">
+      <span>PYTHON · AI/ML · GENERATIVE AI</span>
+      <span>3D VISUALIZATION</span>
+      <span>HE / HIM</span>
+    </div>
+    <div class="hero-cta reveal">
+      <a href="projects.html" data-internal class="btn btn-primary magnetic">View Projects</a>
+      <a href="contact.html" data-internal class="btn btn-ghost magnetic">Let's Connect</a>
+    </div>
+    <div class="scroll-cue"><span class="line"></span>Scroll</div>
+  </section>
+
+  <section>
+    <div class="section-head reveal">
+      <h2>Who I am, in short.</h2>
+      <p class="desc">A builder working at the intersection of software, intelligence, and visual design.</p>
+    </div>
+    <div class="grid-3">
+      <div class="cell reveal"><div class="num">01</div><h3>AI &amp; Python</h3><p>Practical projects in Python, machine learning fundamentals and generative AI — built to be useful, not just theoretical.</p></div>
+      <div class="cell reveal"><div class="num">02</div><h3>Voice &amp; Agents</h3><p>Exploring voice-based assistants and prompt-driven AI agents, including the DEO / Nova assistant concept.</p></div>
+      <div class="cell reveal"><div class="num">03</div><h3>3D Visualization</h3><p>Residential and commercial interior/exterior concepts rendered with 3ds Max and Corona Renderer.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head reveal">
+      <h2>Selected work.</h2>
+      <p class="desc">A glimpse into projects spanning AI, code, and visual design.</p>
+    </div>
+    <div class="grid-2 reveal">
+      <div class="cell">
+        <div class="num">Voice AI · Agent Concept</div>
+        <h3>DEO / Nova — Voice Assistant</h3>
+        <p>A prompt-driven, voice-based AI assistant concept exploring natural interaction and agent workflows.</p>
+      </div>
+      <div class="cell">
+        <div class="num">3D Visualization</div>
+        <h3>Interior &amp; Exterior Concepts</h3>
+        <p>Residential and commercial visualization work rendered with 3ds Max and Corona Renderer.</p>
+      </div>
+    </div>
+    <div class="reveal" style="margin-top:40px;">
+      <a href="projects.html" data-internal class="btn btn-ghost magnetic">See all projects →</a>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head reveal">
+      <h2>Toolkit.</h2>
+      <p class="desc">Languages, frameworks and design tools I reach for.</p>
+    </div>
+    <div class="grid-3">
+      <div class="cell reveal"><div class="num">STACK</div><h3>Python · C/C++</h3><p>Git, GitHub, VS Code — daily drivers for building and shipping.</p></div>
+      <div class="cell reveal"><div class="num">AI</div><h3>ML · Agents</h3><p>Prompt engineering, AI agents, generative AI for the web.</p></div>
+      <div class="cell reveal"><div class="num">DESIGN</div><h3>3ds Max · Figma</h3><p>Corona Renderer, AutoCAD, HTML/CSS, interaction design.</p></div>
+    </div>
+    <div class="reveal" style="margin-top:40px;"><a href="skills.html" data-internal class="btn btn-ghost magnetic">Explore full skill set →</a></div>
+  </section>
+
+  <footer class="site-footer">
+    <span>© 2026 Ashirwad Jha</span>
+    <span>New Delhi, India</span>
+  </footer>
+</main>
+
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Ashirwad Jha</title>
+<meta name="description" content="Connect with Ashirwad Jha on LinkedIn, GitHub and LeetCode.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body data-page="contact">
+
+<div class="cursor-dot"></div>
+<div class="cursor-ring"></div>
+<div id="transition-overlay"></div>
+
+<div id="preloader">
+  <div class="pre-word">Loading Contact</div>
+  <div class="pre-count">00</div>
+  <div class="pre-bar"><span></span></div>
+</div>
+
+<canvas id="bg-canvas"></canvas>
+<div class="grain"></div>
+<div class="vignette"></div>
+
+<header class="nav">
+  <div class="nav-brand"><span class="dot"></span>ASHIRWAD&nbsp;JHA</div>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+  <nav class="nav-links" id="navLinks">
+    <a href="index.html" data-page="home" data-internal>Home</a>
+    <a href="about.html" data-page="about" data-internal>About</a>
+    <a href="projects.html" data-page="projects" data-internal>Projects</a>
+    <a href="skills.html" data-page="skills" data-internal>Skills</a>
+    <a href="contact.html" data-page="contact" data-internal>Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section class="contact-hero" style="padding-top:150px;">
+    <div class="eyebrow reveal">Get In Touch</div>
+    <h1 class="reveal">Let's build something<br>extraordinary.</h1>
+    <p class="reveal" style="margin-top:24px;color:var(--silver);max-width:520px;font-weight:300;">Open to conversations about AI projects, creative tech, and visualization work. Based in New Delhi, working with anyone, anywhere.</p>
+
+    <div class="contact-grid">
+      <a href="https://www.linkedin.com/in/ashirwad-jha-65152b403" target="_blank" rel="noopener" class="contact-card reveal magnetic">
+        <div class="lab">Professional</div>
+        <h3>LinkedIn</h3>
+        <div class="go">Connect →</div>
+      </a>
+      <a href="https://github.com/ashu0914" target="_blank" rel="noopener" class="contact-card reveal magnetic">
+        <div class="lab">Code</div>
+        <h3>GitHub</h3>
+        <div class="go">View repos →</div>
+      </a>
+      <a href="https://leetcode.com/u/ashujha0914/" target="_blank" rel="noopener" class="contact-card reveal magnetic">
+        <div class="lab">Practice</div>
+        <h3>LeetCode</h3>
+        <div class="go">See profile →</div>
+      </a>
+    </div>
+
+    <div class="final-line reveal">
+      <h2>Currently sharpening skills in <strong>AI/ML</strong>, <strong>Python</strong> and <strong>intelligent systems</strong> — always open to connecting over AI projects, creative tech, or visualization work.</h2>
+      <div class="copy-email">
+        <span id="emailText">ashujha0914@gmail.com</span>
+        <button id="copyBtn">Copy</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <span>© 2026 Ashirwad Jha</span>
+    <span>Designed for the future</span>
+  </footer>
+</main>
+
+<script src="main.js"></script>
+<script>
+document.getElementById('copyBtn').addEventListener('click', ()=>{
+  navigator.clipboard.writeText(document.getElementById('emailText').textContent).then(()=>{
+    const btn = document.getElementById('copyBtn');
+    const orig = btn.textContent;
+    btn.textContent = 'Copied';
+    setTimeout(()=> btn.textContent = orig, 1600);
+  });
+});
+</script>
+</body>
+</html>

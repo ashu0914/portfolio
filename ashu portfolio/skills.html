@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Skills — Ashirwad Jha</title>
+<meta name="description" content="Skills and expertise of Ashirwad Jha across AI/ML, Python, tools and 3D visualization.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body data-page="skills">
+
+<div class="cursor-dot"></div>
+<div class="cursor-ring"></div>
+<div id="transition-overlay"></div>
+
+<div id="preloader">
+  <div class="pre-word">Loading Skills</div>
+  <div class="pre-count">00</div>
+  <div class="pre-bar"><span></span></div>
+</div>
+
+<canvas id="bg-canvas"></canvas>
+<div class="grain"></div>
+<div class="vignette"></div>
+
+<header class="nav">
+  <div class="nav-brand"><span class="dot"></span>ASHIRWAD&nbsp;JHA</div>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+  <nav class="nav-links" id="navLinks">
+    <a href="index.html" data-page="home" data-internal>Home</a>
+    <a href="about.html" data-page="about" data-internal>About</a>
+    <a href="projects.html" data-page="projects" data-internal>Projects</a>
+    <a href="skills.html" data-page="skills" data-internal>Skills</a>
+    <a href="contact.html" data-page="contact" data-internal>Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section style="padding-top:150px;">
+    <div class="eyebrow reveal">Expertise</div>
+    <h1 class="reveal" style="font-size:clamp(38px,6vw,80px);max-width:900px;">Builder, designer, AI learner.</h1>
+    <p class="reveal" style="margin-top:20px;color:var(--silver);max-width:560px;font-weight:300;">A rotating look at the tools and disciplines I work across daily.</p>
+
+    <div class="skill-wrap reveal" style="margin-top:60px;">
+      <div class="skill-ring">
+        <div class="skill-ring-inner" id="skillRing"></div>
+      </div>
+    </div>
+
+    <div class="skill-tabs reveal" style="margin-top:20px;">
+      <button class="filter-btn active" data-cat="all">All</button>
+      <button class="filter-btn" data-cat="Industry Knowledge">Industry Knowledge</button>
+      <button class="filter-btn" data-cat="Tools & Technologies">Tools &amp; Technologies</button>
+      <button class="filter-btn" data-cat="Interpersonal Skills">Interpersonal Skills</button>
+      <button class="filter-btn" data-cat="Other Skills">Other Skills</button>
+    </div>
+
+    <div class="skill-list" id="skillList"></div>
+  </section>
+
+  <footer class="site-footer">
+    <span>© 2026 Ashirwad Jha</span>
+    <span>14 Core Skills</span>
+  </footer>
+</main>
+
+<script src="main.js"></script>
+<script src="skills.js"></script>
+</body>
+</html>
